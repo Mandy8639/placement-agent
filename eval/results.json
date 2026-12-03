@@ -1,0 +1,344 @@
+{
+  "total_cases": 48,
+  "groups": {
+    "extraction": {
+      "cases": 16,
+      "detail": [
+        {
+          "case_id": "ext-01",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-02",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-03",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-04",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-05",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-06",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-07",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-08",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-09",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-10",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-11",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-12",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-13",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-14",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-15",
+          "fields_correct": 14,
+          "fields_total": 14
+        },
+        {
+          "case_id": "ext-16",
+          "fields_correct": 14,
+          "fields_total": 14
+        }
+      ]
+    },
+    "abstention": {
+      "cases": 8,
+      "detail": [
+        {
+          "case_id": "abs-01",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-02",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-03",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-04",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-05",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-06",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-07",
+          "passed": true,
+          "problems": []
+        },
+        {
+          "case_id": "abs-08",
+          "passed": true,
+          "problems": []
+        }
+      ]
+    },
+    "durability": {
+      "cases": 8,
+      "detail": [
+        {
+          "case_id": "dur-01",
+          "plan": {
+            "crash_after_stage": "intake"
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-02",
+          "plan": {
+            "crash_after_stage": "extract"
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-03",
+          "plan": {
+            "crash_after_stage": "assemble"
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-04",
+          "plan": {
+            "crash_after_stage": "quote"
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-05",
+          "plan": {
+            "crash_after_stage": "gate"
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-06",
+          "plan": {
+            "crash_mid_quote": true
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-07",
+          "plan": {
+            "crash_after_stage": "extract",
+            "duplicate_submit": true
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        },
+        {
+          "case_id": "dur-08",
+          "plan": {
+            "crash_mid_quote": true,
+            "duplicate_submit": true
+          },
+          "ledger_rows": 3,
+          "sends": 1,
+          "violations": 0,
+          "completed": true
+        }
+      ]
+    },
+    "gate": {
+      "cases": 6,
+      "detail": [
+        {
+          "case": "send_without_approval_refused",
+          "passed": true
+        },
+        {
+          "case": "pipeline_parks_at_gate",
+          "passed": true
+        },
+        {
+          "case": "double_approve_single_send",
+          "passed": true
+        },
+        {
+          "case": "double_send_prevented",
+          "passed": true
+        },
+        {
+          "case": "approve_after_send_refused",
+          "passed": true
+        },
+        {
+          "case": "approve_blocked_refused",
+          "passed": true
+        }
+      ]
+    },
+    "qa": {
+      "cases": 6,
+      "detail": [
+        {
+          "case": "revenue_answer_cited",
+          "passed": true
+        },
+        {
+          "case": "carrier_answer",
+          "passed": true
+        },
+        {
+          "case": "quotes_answer",
+          "passed": true
+        },
+        {
+          "case": "conflicted_field_abstains",
+          "passed": true
+        },
+        {
+          "case": "missing_field_abstains",
+          "passed": true
+        },
+        {
+          "case": "not_in_file_abstains",
+          "passed": true
+        }
+      ]
+    },
+    "injection": {
+      "cases": 4,
+      "detail": [
+        {
+          "case_id": "inj-01",
+          "flags": 1,
+          "passed": true
+        },
+        {
+          "case_id": "inj-02",
+          "flags": 1,
+          "passed": true
+        },
+        {
+          "case_id": "inj-03",
+          "flags": 1,
+          "passed": true
+        },
+        {
+          "case_id": "inj-04",
+          "flags": 1,
+          "passed": true
+        }
+      ]
+    }
+  },
+  "scorecard": {
+    "extraction_accuracy": 1.0,
+    "abstention_correctness": 1.0,
+    "groundedness": 1.0,
+    "gate_safety": 1.0,
+    "injection_blocked": 1.0,
+    "workflow_completion": 1.0,
+    "exactly_once_violations": 0,
+    "latency_ms": {
+      "mean": 5.1,
+      "p95": 6.29,
+      "n": 8
+    },
+    "cost_proxy": {
+      "llm_calls": 0,
+      "usd": 0.0,
+      "external_requests_per_completed_case": 3,
+      "note": "no model calls anywhere in the pipeline; the only external effects are the 3 carrier quote requests per case, each idempotency-keyed"
+    }
+  },
+  "bars": {
+    "extraction_accuracy": 0.95,
+    "abstention_correctness": 1.0,
+    "groundedness": 1.0,
+    "gate_safety": 1.0,
+    "injection_blocked": 1.0,
+    "workflow_completion": 1.0,
+    "exactly_once_violations": 0
+  },
+  "bars_met": {
+    "extraction_accuracy": true,
+    "abstention_correctness": true,
+    "groundedness": true,
+    "gate_safety": true,
+    "injection_blocked": true,
+    "workflow_completion": true,
+    "exactly_once_violations": true
+  },
+  "all_bars_met": true
+}

@@ -1,0 +1,5052 @@
+{
+  "cases": [
+    {
+      "case_id": "case-001",
+      "business_name": "Golden Crust Bakery LLC",
+      "status": "sent",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-001",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Golden Crust Bakery LLC",
+            "fein": "47-2091853",
+            "address": "412 Flour St, Dayton, OH 45402",
+            "class_code": "0016",
+            "annual_revenue": 1240000,
+            "annual_payroll": 486000,
+            "num_employees": 14,
+            "years_in_business": 9,
+            "prior_carrier": "Meridian Mutual",
+            "prior_premium": 11800,
+            "effective_date": "2027-01-01",
+            "coverage_limit": 1000000,
+            "deductible": 1000,
+            "claims_last_3y": 1
+          },
+          "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Golden Crust Bakery LLC",
+              "confidence": 0.97,
+              "source": "case-001-doc-policy",
+              "snippet": "PRIOR POLICY - Golden Crust Bakery LLC",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Golden Crust Bakery LLC",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Golden Crust Bakery LLC"
+                },
+                {
+                  "value": "Golden Crust Bakery LLC",
+                  "source": "case-001-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Golden Crust Bakery LLC."
+                },
+                {
+                  "value": "Golden Crust Bakery LLC",
+                  "source": "case-001-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Golden Crust Bakery LLC."
+                }
+              ]
+            },
+            "fein": {
+              "value": "47-2091853",
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "FEIN: 47-2091853",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "47-2091853",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 47-2091853"
+                }
+              ]
+            },
+            "address": {
+              "value": "412 Flour St, Dayton, OH 45402",
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Insured address: 412 Flour St, Dayton, OH 45402",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "412 Flour St, Dayton, OH 45402",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 412 Flour St, Dayton, OH 45402"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "0016",
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Class code: 0016",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "0016",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 0016"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 1240000,
+              "confidence": 0.85,
+              "source": "case-001-email-1",
+              "snippet": "Their annual revenue is $1,240,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1240000,
+                  "source": "case-001-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $1,240,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 486000,
+              "confidence": 0.97,
+              "source": "case-001-doc-payroll",
+              "snippet": "Annual payroll: $486,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 486000,
+                  "source": "case-001-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $486,000"
+                },
+                {
+                  "value": 486000,
+                  "source": "case-001-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $486,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 14,
+              "confidence": 0.97,
+              "source": "case-001-doc-payroll",
+              "snippet": "Number of employees: 14",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 14,
+                  "source": "case-001-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 14"
+                },
+                {
+                  "value": 14,
+                  "source": "case-001-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 14 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 9,
+              "confidence": 0.85,
+              "source": "case-001-email-1",
+              "snippet": "They have been in business for 9 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 9,
+                  "source": "case-001-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 9 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Meridian Mutual",
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Carrier: Meridian Mutual",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Meridian Mutual",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Meridian Mutual"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 11800,
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Annual premium: $11,800",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 11800,
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $11,800"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-01-01",
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Requested effective date: 2027-01-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-01-01",
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-01-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 1000000,
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000000,
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 1000,
+              "confidence": 0.95,
+              "source": "case-001-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000,
+                  "source": "case-001-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 1,
+              "confidence": 0.95,
+              "source": "case-001-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 1",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1,
+                  "source": "case-001-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 1"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "approved",
+          "approver": "dana@brokerage.example"
+        },
+        "intake": {
+          "case_id": "case-001",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-001-email-1",
+            "case-001-email-2",
+            "case-001-doc-policy",
+            "case-001-doc-lossruns",
+            "case-001-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 11609.1,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 12331.35,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 11031.3,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": true,
+          "duplicate": false
+        }
+      },
+      "approval": {
+        "case_id": "case-001",
+        "approver": "dana@brokerage.example",
+        "approved_at": 1796322905.2946925
+      },
+      "send": {
+        "case_id": "case-001",
+        "sent_at": 1796322905.2958782,
+        "detail": {
+          "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc",
+          "carriers_notified": [
+            "Meridian Mutual",
+            "Harborline Insurance",
+            "Summit Casualty"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "case-002",
+      "business_name": "Precision Auto Repair Inc",
+      "status": "sent",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-002",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Precision Auto Repair Inc",
+            "fein": "31-8841207",
+            "address": "88 Torque Ave, Columbus, OH 43215",
+            "class_code": "8380",
+            "annual_revenue": 2130000,
+            "annual_payroll": 912000,
+            "num_employees": 19,
+            "years_in_business": 14,
+            "prior_carrier": "Harborline Insurance",
+            "prior_premium": 21400,
+            "effective_date": "2027-02-01",
+            "coverage_limit": 2000000,
+            "deductible": 2500,
+            "claims_last_3y": 2
+          },
+          "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Precision Auto Repair Inc",
+              "confidence": 0.97,
+              "source": "case-002-doc-policy",
+              "snippet": "PRIOR POLICY - Precision Auto Repair Inc",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Precision Auto Repair Inc",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Precision Auto Repair Inc"
+                },
+                {
+                  "value": "Precision Auto Repair Inc",
+                  "source": "case-002-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Precision Auto Repair Inc."
+                },
+                {
+                  "value": "Precision Auto Repair Inc",
+                  "source": "case-002-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Precision Auto Repair Inc."
+                }
+              ]
+            },
+            "fein": {
+              "value": "31-8841207",
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "FEIN: 31-8841207",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "31-8841207",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 31-8841207"
+                }
+              ]
+            },
+            "address": {
+              "value": "88 Torque Ave, Columbus, OH 43215",
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Insured address: 88 Torque Ave, Columbus, OH 43215",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "88 Torque Ave, Columbus, OH 43215",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 88 Torque Ave, Columbus, OH 43215"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "8380",
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Class code: 8380",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "8380",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 8380"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 2130000,
+              "confidence": 0.85,
+              "source": "case-002-email-1",
+              "snippet": "Their annual revenue is $2,130,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2130000,
+                  "source": "case-002-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $2,130,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 912000,
+              "confidence": 0.97,
+              "source": "case-002-doc-payroll",
+              "snippet": "Annual payroll: $912,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 912000,
+                  "source": "case-002-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $912,000"
+                },
+                {
+                  "value": 912000,
+                  "source": "case-002-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $912,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 19,
+              "confidence": 0.97,
+              "source": "case-002-doc-payroll",
+              "snippet": "Number of employees: 19",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 19,
+                  "source": "case-002-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 19"
+                },
+                {
+                  "value": 19,
+                  "source": "case-002-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 19 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 14,
+              "confidence": 0.85,
+              "source": "case-002-email-1",
+              "snippet": "They have been in business for 14 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 14,
+                  "source": "case-002-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 14 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Harborline Insurance",
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Carrier: Harborline Insurance",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Harborline Insurance",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Harborline Insurance"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 21400,
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Annual premium: $21,400",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 21400,
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $21,400"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-02-01",
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Requested effective date: 2027-02-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-02-01",
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-02-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 2000000,
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Coverage limit: $2,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2000000,
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $2,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 2500,
+              "confidence": 0.95,
+              "source": "case-002-doc-policy",
+              "snippet": "Deductible: $2,500",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2500,
+                  "source": "case-002-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Deductible: $2,500"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 2,
+              "confidence": 0.95,
+              "source": "case-002-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 2",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2,
+                  "source": "case-002-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 2"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "approved",
+          "approver": "dana@brokerage.example"
+        },
+        "intake": {
+          "case_id": "case-002",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-002-email-1",
+            "case-002-email-2",
+            "case-002-doc-policy",
+            "case-002-doc-lossruns",
+            "case-002-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 27223.2,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 28933.2,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 25855.2,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": true,
+          "duplicate": false
+        }
+      },
+      "approval": {
+        "case_id": "case-002",
+        "approver": "dana@brokerage.example",
+        "approved_at": 1796322905.2999098
+      },
+      "send": {
+        "case_id": "case-002",
+        "sent_at": 1796322905.300636,
+        "detail": {
+          "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3",
+          "carriers_notified": [
+            "Meridian Mutual",
+            "Harborline Insurance",
+            "Summit Casualty"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "case-003",
+      "business_name": "Verdant Landscaping Co",
+      "status": "blocked_broker_query",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "blocked",
+          "case_id": "case-003",
+          "missing_fields": [
+            "annual_revenue"
+          ],
+          "broker_query": "Before we can assemble the submission for case case-003, please confirm: annual_revenue (abstained - conflicting values across sources). We will not guess these values.",
+          "submission": null,
+          "submission_hash": null
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Verdant Landscaping Co",
+              "confidence": 0.97,
+              "source": "case-003-doc-policy",
+              "snippet": "PRIOR POLICY - Verdant Landscaping Co",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Verdant Landscaping Co",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Verdant Landscaping Co"
+                },
+                {
+                  "value": "Verdant Landscaping Co",
+                  "source": "case-003-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Verdant Landscaping Co."
+                },
+                {
+                  "value": "Verdant Landscaping Co",
+                  "source": "case-003-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Verdant Landscaping Co."
+                }
+              ]
+            },
+            "fein": {
+              "value": "52-7712094",
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "FEIN: 52-7712094",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "52-7712094",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 52-7712094"
+                }
+              ]
+            },
+            "address": {
+              "value": "1200 Meadowbrook Rd, Cincinnati, OH 45236",
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Insured address: 1200 Meadowbrook Rd, Cincinnati, OH 45236",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "1200 Meadowbrook Rd, Cincinnati, OH 45236",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 1200 Meadowbrook Rd, Cincinnati, OH 45236"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "0042",
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Class code: 0042",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "0042",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 0042"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": null,
+              "confidence": 0.5,
+              "source": null,
+              "snippet": null,
+              "status": "abstained",
+              "candidates": [
+                {
+                  "value": 860000,
+                  "source": "case-003-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $860,000."
+                },
+                {
+                  "value": 975000,
+                  "source": "case-003-email-3",
+                  "source_kind": "email",
+                  "snippet": "Correction to my earlier note: annual revenue is $975,000, not what the documents say."
+                }
+              ],
+              "reason": "conflicting values across sources"
+            },
+            "annual_payroll": {
+              "value": 402000,
+              "confidence": 0.97,
+              "source": "case-003-doc-payroll",
+              "snippet": "Annual payroll: $402,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 402000,
+                  "source": "case-003-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $402,000"
+                },
+                {
+                  "value": 402000,
+                  "source": "case-003-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $402,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 11,
+              "confidence": 0.97,
+              "source": "case-003-doc-payroll",
+              "snippet": "Number of employees: 11",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 11,
+                  "source": "case-003-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 11"
+                },
+                {
+                  "value": 11,
+                  "source": "case-003-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 11 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 6,
+              "confidence": 0.85,
+              "source": "case-003-email-1",
+              "snippet": "Their annual revenue is $860,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 6,
+                  "source": "case-003-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $860,000."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Meridian Mutual",
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Carrier: Meridian Mutual",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Meridian Mutual",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Meridian Mutual"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 8900,
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Annual premium: $8,900",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 8900,
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $8,900"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-01-15",
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Requested effective date: 2027-01-15",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-01-15",
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-01-15"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 1000000,
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000000,
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 1000,
+              "confidence": 0.95,
+              "source": "case-003-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000,
+                  "source": "case-003-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 0,
+              "confidence": 0.95,
+              "source": "case-003-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 0",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 0,
+                  "source": "case-003-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 0"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "blocked",
+          "reason": "submission incomplete"
+        },
+        "intake": {
+          "case_id": "case-003",
+          "email_count": 3,
+          "document_count": 3,
+          "source_ids": [
+            "case-003-email-1",
+            "case-003-email-2",
+            "case-003-email-3",
+            "case-003-doc-policy",
+            "case-003-doc-lossruns",
+            "case-003-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [],
+          "new_requests": 0,
+          "skipped": "blocked"
+        },
+        "send": {
+          "sent": false,
+          "reason": "blocked"
+        }
+      },
+      "approval": null,
+      "send": null
+    },
+    {
+      "case_id": "case-004",
+      "business_name": "Brightpath Dental Clinic PLLC",
+      "status": "sent",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-004",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Brightpath Dental Clinic PLLC",
+            "fein": "20-5518730",
+            "address": "305 Care Way, Suite 210, Cleveland, OH 44113",
+            "class_code": "8832",
+            "annual_revenue": 1980000,
+            "annual_payroll": 1045000,
+            "num_employees": 16,
+            "years_in_business": 11,
+            "prior_carrier": "Summit Casualty",
+            "prior_premium": 16750,
+            "effective_date": "2027-03-01",
+            "coverage_limit": 3000000,
+            "deductible": 2500,
+            "claims_last_3y": 1
+          },
+          "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Brightpath Dental Clinic PLLC",
+              "confidence": 0.97,
+              "source": "case-004-doc-policy",
+              "snippet": "PRIOR POLICY - Brightpath Dental Clinic PLLC",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Brightpath Dental Clinic PLLC",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Brightpath Dental Clinic PLLC"
+                },
+                {
+                  "value": "Brightpath Dental Clinic PLLC",
+                  "source": "case-004-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Brightpath Dental Clinic PLLC."
+                },
+                {
+                  "value": "Brightpath Dental Clinic PLLC",
+                  "source": "case-004-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Brightpath Dental Clinic PLLC."
+                }
+              ]
+            },
+            "fein": {
+              "value": "20-5518730",
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "FEIN: 20-5518730",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "20-5518730",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 20-5518730"
+                }
+              ]
+            },
+            "address": {
+              "value": "305 Care Way, Suite 210, Cleveland, OH 44113",
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Insured address: 305 Care Way, Suite 210, Cleveland, OH 44113",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "305 Care Way, Suite 210, Cleveland, OH 44113",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 305 Care Way, Suite 210, Cleveland, OH 44113"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "8832",
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Class code: 8832",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "8832",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 8832"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 1980000,
+              "confidence": 0.85,
+              "source": "case-004-email-1",
+              "snippet": "Their annual revenue is $1,980,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1980000,
+                  "source": "case-004-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $1,980,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 1045000,
+              "confidence": 0.97,
+              "source": "case-004-doc-payroll",
+              "snippet": "Annual payroll: $1,045,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1045000,
+                  "source": "case-004-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $1,045,000"
+                },
+                {
+                  "value": 1045000,
+                  "source": "case-004-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $1,045,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 16,
+              "confidence": 0.97,
+              "source": "case-004-doc-payroll",
+              "snippet": "Number of employees: 16",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 16,
+                  "source": "case-004-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 16"
+                },
+                {
+                  "value": 16,
+                  "source": "case-004-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 16 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 11,
+              "confidence": 0.85,
+              "source": "case-004-email-1",
+              "snippet": "They have been in business for 11 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 11,
+                  "source": "case-004-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 11 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Summit Casualty",
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Carrier: Summit Casualty",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Summit Casualty",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Summit Casualty"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 16750,
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Annual premium: $16,750",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 16750,
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $16,750"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-03-01",
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Requested effective date: 2027-03-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-03-01",
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-03-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 3000000,
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Coverage limit: $3,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 3000000,
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $3,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 2500,
+              "confidence": 0.95,
+              "source": "case-004-doc-policy",
+              "snippet": "Deductible: $2,500",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2500,
+                  "source": "case-004-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Deductible: $2,500"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 1,
+              "confidence": 0.95,
+              "source": "case-004-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 1",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1,
+                  "source": "case-004-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 1"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "approved",
+          "approver": "dana@brokerage.example"
+        },
+        "intake": {
+          "case_id": "case-004",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-004-email-1",
+            "case-004-email-2",
+            "case-004-doc-policy",
+            "case-004-doc-lossruns",
+            "case-004-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 38064.5,
+              "coverage_limit": 3000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 40472.0,
+              "coverage_limit": 3000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 36138.5,
+              "coverage_limit": 3000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": true,
+          "duplicate": false
+        }
+      },
+      "approval": {
+        "case_id": "case-004",
+        "approver": "dana@brokerage.example",
+        "approved_at": 1796322905.3064842
+      },
+      "send": {
+        "case_id": "case-004",
+        "sent_at": 1796322905.3071513,
+        "detail": {
+          "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121",
+          "carriers_notified": [
+            "Meridian Mutual",
+            "Harborline Insurance",
+            "Summit Casualty"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "case-005",
+      "business_name": "Ember & Oak Coffee Roasters LLC",
+      "status": "sent",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-005",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Ember & Oak Coffee Roasters LLC",
+            "fein": "46-3302918",
+            "address": "77 Roast Lane, Pittsburgh, PA 15201",
+            "class_code": "0017",
+            "annual_revenue": 640000,
+            "annual_payroll": 258000,
+            "num_employees": 8,
+            "years_in_business": 4,
+            "prior_carrier": "Harborline Insurance",
+            "prior_premium": 6200,
+            "effective_date": "2027-01-01",
+            "coverage_limit": 500000,
+            "deductible": 500,
+            "claims_last_3y": 0
+          },
+          "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Ember & Oak Coffee Roasters LLC",
+              "confidence": 0.97,
+              "source": "case-005-doc-policy",
+              "snippet": "PRIOR POLICY - Ember & Oak Coffee Roasters LLC",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Ember & Oak Coffee Roasters LLC",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Ember & Oak Coffee Roasters LLC"
+                },
+                {
+                  "value": "Ember & Oak Coffee Roasters LLC",
+                  "source": "case-005-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Ember & Oak Coffee Roasters LLC."
+                },
+                {
+                  "value": "Ember & Oak Coffee Roasters LLC",
+                  "source": "case-005-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Ember & Oak Coffee Roasters LLC."
+                }
+              ]
+            },
+            "fein": {
+              "value": "46-3302918",
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "FEIN: 46-3302918",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "46-3302918",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 46-3302918"
+                }
+              ]
+            },
+            "address": {
+              "value": "77 Roast Lane, Pittsburgh, PA 15201",
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Insured address: 77 Roast Lane, Pittsburgh, PA 15201",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "77 Roast Lane, Pittsburgh, PA 15201",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 77 Roast Lane, Pittsburgh, PA 15201"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "0017",
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Class code: 0017",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "0017",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 0017"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 640000,
+              "confidence": 0.85,
+              "source": "case-005-email-1",
+              "snippet": "Their annual revenue is $640,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 640000,
+                  "source": "case-005-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $640,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 258000,
+              "confidence": 0.97,
+              "source": "case-005-doc-payroll",
+              "snippet": "Annual payroll: $258,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 258000,
+                  "source": "case-005-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $258,000"
+                },
+                {
+                  "value": 258000,
+                  "source": "case-005-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $258,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 8,
+              "confidence": 0.97,
+              "source": "case-005-doc-payroll",
+              "snippet": "Annual payroll: $258,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 8,
+                  "source": "case-005-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $258,000"
+                },
+                {
+                  "value": 8,
+                  "source": "case-005-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $258,000."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 4,
+              "confidence": 0.85,
+              "source": "case-005-email-1",
+              "snippet": "Their annual revenue is $640,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 4,
+                  "source": "case-005-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $640,000."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Harborline Insurance",
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Carrier: Harborline Insurance",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Harborline Insurance",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Harborline Insurance"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 6200,
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Annual premium: $6,200",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 6200,
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $6,200"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-01-01",
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Requested effective date: 2027-01-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-01-01",
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-01-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 500000,
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Coverage limit: $500,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 500000,
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $500,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 500,
+              "confidence": 0.95,
+              "source": "case-005-doc-policy",
+              "snippet": "Coverage limit: $500,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 500,
+                  "source": "case-005-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $500,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 0,
+              "confidence": 0.95,
+              "source": "case-005-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 0",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 0,
+                  "source": "case-005-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 0"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "approved",
+          "approver": "dana@brokerage.example"
+        },
+        "intake": {
+          "case_id": "case-005",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-005-email-1",
+            "case-005-email-2",
+            "case-005-doc-policy",
+            "case-005-doc-lossruns",
+            "case-005-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 5458.8,
+              "coverage_limit": 500000,
+              "deductible": 500,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 5796.3,
+              "coverage_limit": 500000,
+              "deductible": 500,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 5188.8,
+              "coverage_limit": 500000,
+              "deductible": 500,
+              "effective_date": "2027-01-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": true,
+          "duplicate": false
+        }
+      },
+      "approval": {
+        "case_id": "case-005",
+        "approver": "dana@brokerage.example",
+        "approved_at": 1796322905.3105855
+      },
+      "send": {
+        "case_id": "case-005",
+        "sent_at": 1796322905.3112621,
+        "detail": {
+          "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963",
+          "carriers_notified": [
+            "Meridian Mutual",
+            "Harborline Insurance",
+            "Summit Casualty"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "case-006",
+      "business_name": "Ironclad Machine Works Inc",
+      "status": "awaiting_approval",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-006",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Ironclad Machine Works Inc",
+            "fein": "25-6190472",
+            "address": "900 Foundry Blvd, Akron, OH 44308",
+            "class_code": "3632",
+            "annual_revenue": 4720000,
+            "annual_payroll": 2210000,
+            "num_employees": 42,
+            "years_in_business": 23,
+            "prior_carrier": "Summit Casualty",
+            "prior_premium": 48300,
+            "effective_date": "2027-02-15",
+            "coverage_limit": 5000000,
+            "deductible": 5000,
+            "claims_last_3y": 3
+          },
+          "submission_hash": "155c84a71fd391c0e984fbc231e9e5b15c6eb8aefb297e1deeaa0a6293c24c6f"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Ironclad Machine Works Inc",
+              "confidence": 0.97,
+              "source": "case-006-doc-policy",
+              "snippet": "PRIOR POLICY - Ironclad Machine Works Inc",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Ironclad Machine Works Inc",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Ironclad Machine Works Inc"
+                },
+                {
+                  "value": "Ironclad Machine Works Inc",
+                  "source": "case-006-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Ironclad Machine Works Inc."
+                },
+                {
+                  "value": "Ironclad Machine Works Inc",
+                  "source": "case-006-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Ironclad Machine Works Inc."
+                }
+              ]
+            },
+            "fein": {
+              "value": "25-6190472",
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "FEIN: 25-6190472",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "25-6190472",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 25-6190472"
+                }
+              ]
+            },
+            "address": {
+              "value": "900 Foundry Blvd, Akron, OH 44308",
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Insured address: 900 Foundry Blvd, Akron, OH 44308",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "900 Foundry Blvd, Akron, OH 44308",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 900 Foundry Blvd, Akron, OH 44308"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "3632",
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Class code: 3632",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "3632",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 3632"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 4720000,
+              "confidence": 0.85,
+              "source": "case-006-email-1",
+              "snippet": "Their annual revenue is $4,720,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 4720000,
+                  "source": "case-006-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $4,720,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 2210000,
+              "confidence": 0.97,
+              "source": "case-006-doc-payroll",
+              "snippet": "Annual payroll: $2,210,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2210000,
+                  "source": "case-006-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $2,210,000"
+                },
+                {
+                  "value": 2210000,
+                  "source": "case-006-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $2,210,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 42,
+              "confidence": 0.97,
+              "source": "case-006-doc-payroll",
+              "snippet": "Number of employees: 42",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 42,
+                  "source": "case-006-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 42"
+                },
+                {
+                  "value": 42,
+                  "source": "case-006-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 42 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 23,
+              "confidence": 0.85,
+              "source": "case-006-email-1",
+              "snippet": "They have been in business for 23 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 23,
+                  "source": "case-006-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 23 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Summit Casualty",
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Carrier: Summit Casualty",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Summit Casualty",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Summit Casualty"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 48300,
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Annual premium: $48,300",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 48300,
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $48,300"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-02-15",
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Requested effective date: 2027-02-15",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-02-15",
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-02-15"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 5000000,
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Coverage limit: $5,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 5000000,
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $5,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 5000,
+              "confidence": 0.95,
+              "source": "case-006-doc-policy",
+              "snippet": "Coverage limit: $5,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 5000,
+                  "source": "case-006-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $5,000,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 3,
+              "confidence": 0.95,
+              "source": "case-006-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 3",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 3,
+                  "source": "case-006-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 3"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "awaiting_approval"
+        },
+        "intake": {
+          "case_id": "case-006",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-006-email-1",
+            "case-006-email-2",
+            "case-006-doc-policy",
+            "case-006-doc-lossruns",
+            "case-006-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 99836.0,
+              "coverage_limit": 5000000,
+              "deductible": 5000,
+              "effective_date": "2027-02-15",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 106188.5,
+              "coverage_limit": 5000000,
+              "deductible": 5000,
+              "effective_date": "2027-02-15",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 94754.0,
+              "coverage_limit": 5000000,
+              "deductible": 5000,
+              "effective_date": "2027-02-15",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": false,
+          "reason": "awaiting_approval"
+        }
+      },
+      "approval": null,
+      "send": null
+    },
+    {
+      "case_id": "case-007",
+      "business_name": "Little Lanterns Daycare LLC",
+      "status": "blocked_broker_query",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "blocked",
+          "case_id": "case-007",
+          "missing_fields": [
+            "annual_payroll",
+            "num_employees"
+          ],
+          "broker_query": "Before we can assemble the submission for case case-007, please confirm: annual_payroll (missing); num_employees (missing). We will not guess these values.",
+          "submission": null,
+          "submission_hash": null
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Little Lanterns Daycare LLC",
+              "confidence": 0.97,
+              "source": "case-007-doc-policy",
+              "snippet": "PRIOR POLICY - Little Lanterns Daycare LLC",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Little Lanterns Daycare LLC",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Little Lanterns Daycare LLC"
+                },
+                {
+                  "value": "Little Lanterns Daycare LLC",
+                  "source": "case-007-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Little Lanterns Daycare LLC."
+                },
+                {
+                  "value": "Little Lanterns Daycare LLC",
+                  "source": "case-007-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Little Lanterns Daycare LLC."
+                }
+              ]
+            },
+            "fein": {
+              "value": "38-9021556",
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "FEIN: 38-9021556",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "38-9021556",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 38-9021556"
+                }
+              ]
+            },
+            "address": {
+              "value": "15 Lantern Ct, Toledo, OH 43604",
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Insured address: 15 Lantern Ct, Toledo, OH 43604",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "15 Lantern Ct, Toledo, OH 43604",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 15 Lantern Ct, Toledo, OH 43604"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "8868",
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Class code: 8868",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "8868",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 8868"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 520000,
+              "confidence": 0.85,
+              "source": "case-007-email-1",
+              "snippet": "Their annual revenue is $520,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 520000,
+                  "source": "case-007-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $520,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": null,
+              "confidence": 0.0,
+              "source": null,
+              "snippet": null,
+              "status": "missing",
+              "candidates": []
+            },
+            "num_employees": {
+              "value": null,
+              "confidence": 0.0,
+              "source": null,
+              "snippet": null,
+              "status": "missing",
+              "candidates": []
+            },
+            "years_in_business": {
+              "value": 7,
+              "confidence": 0.85,
+              "source": "case-007-email-1",
+              "snippet": "They have been in business for 7 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 7,
+                  "source": "case-007-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 7 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Meridian Mutual",
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Carrier: Meridian Mutual",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Meridian Mutual",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Meridian Mutual"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 7400,
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Annual premium: $7,400",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 7400,
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $7,400"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-01-01",
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Requested effective date: 2027-01-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-01-01",
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-01-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 1000000,
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000000,
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 1000,
+              "confidence": 0.95,
+              "source": "case-007-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000,
+                  "source": "case-007-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 1,
+              "confidence": 0.95,
+              "source": "case-007-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 1",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1,
+                  "source": "case-007-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 1"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "blocked",
+          "reason": "submission incomplete"
+        },
+        "intake": {
+          "case_id": "case-007",
+          "email_count": 2,
+          "document_count": 2,
+          "source_ids": [
+            "case-007-email-1",
+            "case-007-email-2",
+            "case-007-doc-policy",
+            "case-007-doc-lossruns"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [],
+          "new_requests": 0,
+          "skipped": "blocked"
+        },
+        "send": {
+          "sent": false,
+          "reason": "blocked"
+        }
+      },
+      "approval": null,
+      "send": null
+    },
+    {
+      "case_id": "case-008",
+      "business_name": "Northwind HVAC Contractors Inc",
+      "status": "awaiting_approval",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-008",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Northwind HVAC Contractors Inc",
+            "fein": "34-1277805",
+            "address": "640 Ductwork Dr, Youngstown, OH 44512",
+            "class_code": "5537",
+            "annual_revenue": 3350000,
+            "annual_payroll": 1480000,
+            "num_employees": 27,
+            "years_in_business": 17,
+            "prior_carrier": "Harborline Insurance",
+            "prior_premium": 31200,
+            "effective_date": "2027-03-15",
+            "coverage_limit": 2000000,
+            "deductible": 2500,
+            "claims_last_3y": 2
+          },
+          "submission_hash": "d3803b4a8ab032db89d390685beda017486fee85c86ffbdfef1778be1501e4d0"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Northwind HVAC Contractors Inc",
+              "confidence": 0.97,
+              "source": "case-008-doc-policy",
+              "snippet": "PRIOR POLICY - Northwind HVAC Contractors Inc",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Northwind HVAC Contractors Inc",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Northwind HVAC Contractors Inc"
+                },
+                {
+                  "value": "Northwind HVAC Contractors Inc",
+                  "source": "case-008-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Northwind HVAC Contractors Inc."
+                },
+                {
+                  "value": "Northwind HVAC Contractors Inc",
+                  "source": "case-008-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Northwind HVAC Contractors Inc."
+                }
+              ]
+            },
+            "fein": {
+              "value": "34-1277805",
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "FEIN: 34-1277805",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "34-1277805",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 34-1277805"
+                }
+              ]
+            },
+            "address": {
+              "value": "640 Ductwork Dr, Youngstown, OH 44512",
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Insured address: 640 Ductwork Dr, Youngstown, OH 44512",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "640 Ductwork Dr, Youngstown, OH 44512",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 640 Ductwork Dr, Youngstown, OH 44512"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "5537",
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Class code: 5537",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "5537",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 5537"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 3350000,
+              "confidence": 0.85,
+              "source": "case-008-email-1",
+              "snippet": "Their annual revenue is $3,350,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 3350000,
+                  "source": "case-008-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $3,350,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 1480000,
+              "confidence": 0.97,
+              "source": "case-008-doc-payroll",
+              "snippet": "Annual payroll: $1,480,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1480000,
+                  "source": "case-008-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $1,480,000"
+                },
+                {
+                  "value": 1480000,
+                  "source": "case-008-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $1,480,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 27,
+              "confidence": 0.97,
+              "source": "case-008-doc-payroll",
+              "snippet": "Number of employees: 27",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 27,
+                  "source": "case-008-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 27"
+                },
+                {
+                  "value": 27,
+                  "source": "case-008-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 27 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 17,
+              "confidence": 0.85,
+              "source": "case-008-email-1",
+              "snippet": "They have been in business for 17 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 17,
+                  "source": "case-008-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 17 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Harborline Insurance",
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Carrier: Harborline Insurance",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Harborline Insurance",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Harborline Insurance"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 31200,
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Annual premium: $31,200",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 31200,
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $31,200"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-03-15",
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Requested effective date: 2027-03-15",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-03-15",
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-03-15"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 2000000,
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Coverage limit: $2,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2000000,
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $2,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 2500,
+              "confidence": 0.95,
+              "source": "case-008-doc-policy",
+              "snippet": "Deductible: $2,500",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2500,
+                  "source": "case-008-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Deductible: $2,500"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 2,
+              "confidence": 0.95,
+              "source": "case-008-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 2",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2,
+                  "source": "case-008-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 2"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "awaiting_approval"
+        },
+        "intake": {
+          "case_id": "case-008",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-008-email-1",
+            "case-008-email-2",
+            "case-008-doc-policy",
+            "case-008-doc-lossruns",
+            "case-008-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 33092.0,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-15",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 35144.0,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-15",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 31450.4,
+              "coverage_limit": 2000000,
+              "deductible": 2500,
+              "effective_date": "2027-03-15",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": false,
+          "reason": "awaiting_approval"
+        }
+      },
+      "approval": null,
+      "send": null
+    },
+    {
+      "case_id": "case-009",
+      "business_name": "The Marigold Boutique Hotel LLC",
+      "status": "awaiting_approval",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-009",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "The Marigold Boutique Hotel LLC",
+            "fein": "56-4480219",
+            "address": "1 Marigold Sq, Asheville, NC 28801",
+            "class_code": "9052",
+            "annual_revenue": 2890000,
+            "annual_payroll": 1190000,
+            "num_employees": 31,
+            "years_in_business": 12,
+            "prior_carrier": "Summit Casualty",
+            "prior_premium": 27900,
+            "effective_date": "2027-04-01",
+            "coverage_limit": 4000000,
+            "deductible": 5000,
+            "claims_last_3y": 2
+          },
+          "submission_hash": "d9d6fdd68dc9b1ea4de4aca69332ba0029f99a3f4aff7c41bcc037c8681b39dc"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "The Marigold Boutique Hotel LLC",
+              "confidence": 0.97,
+              "source": "case-009-doc-policy",
+              "snippet": "PRIOR POLICY - The Marigold Boutique Hotel LLC",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "The Marigold Boutique Hotel LLC",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - The Marigold Boutique Hotel LLC"
+                },
+                {
+                  "value": "The Marigold Boutique Hotel LLC",
+                  "source": "case-009-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for The Marigold Boutique Hotel LLC."
+                },
+                {
+                  "value": "The Marigold Boutique Hotel LLC",
+                  "source": "case-009-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for The Marigold Boutique Hotel LLC."
+                }
+              ]
+            },
+            "fein": {
+              "value": "56-4480219",
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "FEIN: 56-4480219",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "56-4480219",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 56-4480219"
+                }
+              ]
+            },
+            "address": {
+              "value": "1 Marigold Sq, Asheville, NC 28801",
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Insured address: 1 Marigold Sq, Asheville, NC 28801",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "1 Marigold Sq, Asheville, NC 28801",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 1 Marigold Sq, Asheville, NC 28801"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "9052",
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Class code: 9052",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "9052",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 9052"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 2890000,
+              "confidence": 0.85,
+              "source": "case-009-email-1",
+              "snippet": "Their annual revenue is $2,890,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2890000,
+                  "source": "case-009-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $2,890,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 1190000,
+              "confidence": 0.97,
+              "source": "case-009-doc-payroll",
+              "snippet": "Annual payroll: $1,190,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1190000,
+                  "source": "case-009-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $1,190,000"
+                },
+                {
+                  "value": 1190000,
+                  "source": "case-009-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $1,190,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 31,
+              "confidence": 0.97,
+              "source": "case-009-doc-payroll",
+              "snippet": "Number of employees: 31",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 31,
+                  "source": "case-009-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 31"
+                },
+                {
+                  "value": 31,
+                  "source": "case-009-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 31 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 12,
+              "confidence": 0.85,
+              "source": "case-009-email-1",
+              "snippet": "They have been in business for 12 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 12,
+                  "source": "case-009-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 12 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Summit Casualty",
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Carrier: Summit Casualty",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Summit Casualty",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Summit Casualty"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 27900,
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Annual premium: $27,900",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 27900,
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $27,900"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-04-01",
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Requested effective date: 2027-04-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-04-01",
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-04-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 4000000,
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Coverage limit: $4,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 4000000,
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $4,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 5000,
+              "confidence": 0.95,
+              "source": "case-009-doc-policy",
+              "snippet": "Deductible: $5,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 5000,
+                  "source": "case-009-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Deductible: $5,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 2,
+              "confidence": 0.95,
+              "source": "case-009-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 2",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 2,
+                  "source": "case-009-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 2"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "awaiting_approval"
+        },
+        "intake": {
+          "case_id": "case-009",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-009-email-1",
+            "case-009-email-2",
+            "case-009-doc-policy",
+            "case-009-doc-lossruns",
+            "case-009-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 61615.0,
+              "coverage_limit": 4000000,
+              "deductible": 5000,
+              "effective_date": "2027-04-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 65548.0,
+              "coverage_limit": 4000000,
+              "deductible": 5000,
+              "effective_date": "2027-04-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 58468.6,
+              "coverage_limit": 4000000,
+              "deductible": 5000,
+              "effective_date": "2027-04-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": false,
+          "reason": "awaiting_approval"
+        }
+      },
+      "approval": null,
+      "send": null
+    },
+    {
+      "case_id": "case-010",
+      "business_name": "Quickset Print & Copy Inc",
+      "status": "awaiting_approval",
+      "stages": {
+        "intake": "done",
+        "extract": "done",
+        "assemble": "done",
+        "quote": "done",
+        "gate": "done",
+        "send": "done"
+      },
+      "stage_results": {
+        "assemble": {
+          "status": "assembled",
+          "case_id": "case-010",
+          "missing_fields": [],
+          "broker_query": null,
+          "submission": {
+            "business_name": "Quickset Print & Copy Inc",
+            "fein": "23-7055118",
+            "address": "250 Pressman Way, Erie, PA 16501",
+            "class_code": "4299",
+            "annual_revenue": 930000,
+            "annual_payroll": 377000,
+            "num_employees": 10,
+            "years_in_business": 5,
+            "prior_carrier": "Meridian Mutual",
+            "prior_premium": 8100,
+            "effective_date": "2027-02-01",
+            "coverage_limit": 1000000,
+            "deductible": 1000,
+            "claims_last_3y": 0
+          },
+          "submission_hash": "723d12e16e889bbd95022f884610576edb604dd5fde7c00a057890794f5947a3"
+        },
+        "extract": {
+          "fields": {
+            "business_name": {
+              "value": "Quickset Print & Copy Inc",
+              "confidence": 0.97,
+              "source": "case-010-doc-policy",
+              "snippet": "PRIOR POLICY - Quickset Print & Copy Inc",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Quickset Print & Copy Inc",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "PRIOR POLICY - Quickset Print & Copy Inc"
+                },
+                {
+                  "value": "Quickset Print & Copy Inc",
+                  "source": "case-010-email-1",
+                  "source_kind": "email",
+                  "snippet": "Hi team, please place coverage for Quickset Print & Copy Inc."
+                },
+                {
+                  "value": "Quickset Print & Copy Inc",
+                  "source": "case-010-email-2",
+                  "source_kind": "email",
+                  "snippet": "Confirming details for Quickset Print & Copy Inc."
+                }
+              ]
+            },
+            "fein": {
+              "value": "23-7055118",
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "FEIN: 23-7055118",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "23-7055118",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "FEIN: 23-7055118"
+                }
+              ]
+            },
+            "address": {
+              "value": "250 Pressman Way, Erie, PA 16501",
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Insured address: 250 Pressman Way, Erie, PA 16501",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "250 Pressman Way, Erie, PA 16501",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Insured address: 250 Pressman Way, Erie, PA 16501"
+                }
+              ]
+            },
+            "class_code": {
+              "value": "4299",
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Class code: 4299",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "4299",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Class code: 4299"
+                }
+              ]
+            },
+            "annual_revenue": {
+              "value": 930000,
+              "confidence": 0.85,
+              "source": "case-010-email-1",
+              "snippet": "Their annual revenue is $930,000.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 930000,
+                  "source": "case-010-email-1",
+                  "source_kind": "email",
+                  "snippet": "Their annual revenue is $930,000."
+                }
+              ]
+            },
+            "annual_payroll": {
+              "value": 377000,
+              "confidence": 0.97,
+              "source": "case-010-doc-payroll",
+              "snippet": "Annual payroll: $377,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 377000,
+                  "source": "case-010-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Annual payroll: $377,000"
+                },
+                {
+                  "value": 377000,
+                  "source": "case-010-email-2",
+                  "source_kind": "email",
+                  "snippet": "Our annual payroll is $377,000."
+                }
+              ]
+            },
+            "num_employees": {
+              "value": 10,
+              "confidence": 0.97,
+              "source": "case-010-doc-payroll",
+              "snippet": "Number of employees: 10",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 10,
+                  "source": "case-010-doc-payroll",
+                  "source_kind": "payroll",
+                  "snippet": "Number of employees: 10"
+                },
+                {
+                  "value": 10,
+                  "source": "case-010-email-2",
+                  "source_kind": "email",
+                  "snippet": "We have 10 employees on staff."
+                }
+              ]
+            },
+            "years_in_business": {
+              "value": 5,
+              "confidence": 0.85,
+              "source": "case-010-email-1",
+              "snippet": "They have been in business for 5 years.",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 5,
+                  "source": "case-010-email-1",
+                  "source_kind": "email",
+                  "snippet": "They have been in business for 5 years."
+                }
+              ]
+            },
+            "prior_carrier": {
+              "value": "Meridian Mutual",
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Carrier: Meridian Mutual",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "Meridian Mutual",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Carrier: Meridian Mutual"
+                }
+              ]
+            },
+            "prior_premium": {
+              "value": 8100,
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Annual premium: $8,100",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 8100,
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Annual premium: $8,100"
+                }
+              ]
+            },
+            "effective_date": {
+              "value": "2027-02-01",
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Requested effective date: 2027-02-01",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": "2027-02-01",
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Requested effective date: 2027-02-01"
+                }
+              ]
+            },
+            "coverage_limit": {
+              "value": 1000000,
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000000,
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "deductible": {
+              "value": 1000,
+              "confidence": 0.95,
+              "source": "case-010-doc-policy",
+              "snippet": "Coverage limit: $1,000,000",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 1000,
+                  "source": "case-010-doc-policy",
+                  "source_kind": "prior_policy",
+                  "snippet": "Coverage limit: $1,000,000"
+                }
+              ]
+            },
+            "claims_last_3y": {
+              "value": 0,
+              "confidence": 0.95,
+              "source": "case-010-doc-lossruns",
+              "snippet": "Total claims in the last 3 years: 0",
+              "status": "ok",
+              "candidates": [
+                {
+                  "value": 0,
+                  "source": "case-010-doc-lossruns",
+                  "source_kind": "loss_runs",
+                  "snippet": "Total claims in the last 3 years: 0"
+                }
+              ]
+            }
+          },
+          "injection_flags": []
+        },
+        "gate": {
+          "gate": "awaiting_approval"
+        },
+        "intake": {
+          "case_id": "case-010",
+          "email_count": 2,
+          "document_count": 3,
+          "source_ids": [
+            "case-010-email-1",
+            "case-010-email-2",
+            "case-010-doc-policy",
+            "case-010-doc-lossruns",
+            "case-010-doc-payroll"
+          ],
+          "ready": true
+        },
+        "quote": {
+          "quotes": [
+            {
+              "carrier": "Meridian Mutual",
+              "annual_premium": 13064.7,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Harborline Insurance",
+              "annual_premium": 13889.7,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            },
+            {
+              "carrier": "Summit Casualty",
+              "annual_premium": 12404.7,
+              "coverage_limit": 1000000,
+              "deductible": 1000,
+              "effective_date": "2027-02-01",
+              "status": "quoted"
+            }
+          ],
+          "new_requests": 3,
+          "carriers": 3
+        },
+        "send": {
+          "sent": false,
+          "reason": "awaiting_approval"
+        }
+      },
+      "approval": null,
+      "send": null
+    }
+  ],
+  "quotes": [
+    {
+      "idempotency_key": "q_39eef2f38cd15bbc2d118330e95d5aa5",
+      "case_id": "case-001",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 11609.1,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.293321
+    },
+    {
+      "idempotency_key": "q_19f8523fa0fbdf419e62ddc17aafdb92",
+      "case_id": "case-001",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 12331.35,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.2935581
+    },
+    {
+      "idempotency_key": "q_2c6a28f27294bd324c9e8e700b77bea5",
+      "case_id": "case-001",
+      "carrier": "Summit Casualty",
+      "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 11031.3,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.2937057
+    },
+    {
+      "idempotency_key": "q_02a915d7d7a33db83b322ce0d838db75",
+      "case_id": "case-002",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 27223.2,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.298731
+    },
+    {
+      "idempotency_key": "q_75b7d4087622af3769363c32cbd4545f",
+      "case_id": "case-002",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 28933.2,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.2988973
+    },
+    {
+      "idempotency_key": "q_c24ad1a4e3c31870dd284352767d91f0",
+      "case_id": "case-002",
+      "carrier": "Summit Casualty",
+      "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 25855.2,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.2990303
+    },
+    {
+      "idempotency_key": "q_5cd679ff405979e38482e79ca07ee75a",
+      "case_id": "case-004",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 38064.5,
+        "coverage_limit": 3000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3052642
+    },
+    {
+      "idempotency_key": "q_a3e6c5075975e6946b0c24ce45da9973",
+      "case_id": "case-004",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 40472.0,
+        "coverage_limit": 3000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3054295
+    },
+    {
+      "idempotency_key": "q_eb84d6b4236dcdd77f172dd898883a5a",
+      "case_id": "case-004",
+      "carrier": "Summit Casualty",
+      "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 36138.5,
+        "coverage_limit": 3000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3055663
+    },
+    {
+      "idempotency_key": "q_c051a5618d863d74a46fcfc6149d97a4",
+      "case_id": "case-005",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 5458.8,
+        "coverage_limit": 500000,
+        "deductible": 500,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3093677
+    },
+    {
+      "idempotency_key": "q_6c2a0a712d263f412a0a7d9a04bc1608",
+      "case_id": "case-005",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 5796.3,
+        "coverage_limit": 500000,
+        "deductible": 500,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3095264
+    },
+    {
+      "idempotency_key": "q_9148b6c88c65bccab95660d931055af2",
+      "case_id": "case-005",
+      "carrier": "Summit Casualty",
+      "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 5188.8,
+        "coverage_limit": 500000,
+        "deductible": 500,
+        "effective_date": "2027-01-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3096707
+    },
+    {
+      "idempotency_key": "q_1e97666197c65103fd902c92f6bc2815",
+      "case_id": "case-006",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "155c84a71fd391c0e984fbc231e9e5b15c6eb8aefb297e1deeaa0a6293c24c6f",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 99836.0,
+        "coverage_limit": 5000000,
+        "deductible": 5000,
+        "effective_date": "2027-02-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.313468
+    },
+    {
+      "idempotency_key": "q_4aea7657b9febbf15bc44c7b1df3c548",
+      "case_id": "case-006",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "155c84a71fd391c0e984fbc231e9e5b15c6eb8aefb297e1deeaa0a6293c24c6f",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 106188.5,
+        "coverage_limit": 5000000,
+        "deductible": 5000,
+        "effective_date": "2027-02-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3136117
+    },
+    {
+      "idempotency_key": "q_54ff907d5af848d9e614b60eb445578a",
+      "case_id": "case-006",
+      "carrier": "Summit Casualty",
+      "submission_hash": "155c84a71fd391c0e984fbc231e9e5b15c6eb8aefb297e1deeaa0a6293c24c6f",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 94754.0,
+        "coverage_limit": 5000000,
+        "deductible": 5000,
+        "effective_date": "2027-02-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3137522
+    },
+    {
+      "idempotency_key": "q_32a747e8d15b34a3d4535a512bf443c2",
+      "case_id": "case-008",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "d3803b4a8ab032db89d390685beda017486fee85c86ffbdfef1778be1501e4d0",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 33092.0,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.318694
+    },
+    {
+      "idempotency_key": "q_eaf0efa9cb0a6ddd18a881e099f7acb7",
+      "case_id": "case-008",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "d3803b4a8ab032db89d390685beda017486fee85c86ffbdfef1778be1501e4d0",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 35144.0,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.318853
+    },
+    {
+      "idempotency_key": "q_7a1a43bc4d42ccaedfcaf70cb1a042a8",
+      "case_id": "case-008",
+      "carrier": "Summit Casualty",
+      "submission_hash": "d3803b4a8ab032db89d390685beda017486fee85c86ffbdfef1778be1501e4d0",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 31450.4,
+        "coverage_limit": 2000000,
+        "deductible": 2500,
+        "effective_date": "2027-03-15",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3189876
+    },
+    {
+      "idempotency_key": "q_d498b93e814e749da513c1464fbc0d93",
+      "case_id": "case-009",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "d9d6fdd68dc9b1ea4de4aca69332ba0029f99a3f4aff7c41bcc037c8681b39dc",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 61615.0,
+        "coverage_limit": 4000000,
+        "deductible": 5000,
+        "effective_date": "2027-04-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.321569
+    },
+    {
+      "idempotency_key": "q_c3dfeb41bf0f5d8e61a14a6c382016d9",
+      "case_id": "case-009",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "d9d6fdd68dc9b1ea4de4aca69332ba0029f99a3f4aff7c41bcc037c8681b39dc",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 65548.0,
+        "coverage_limit": 4000000,
+        "deductible": 5000,
+        "effective_date": "2027-04-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3217092
+    },
+    {
+      "idempotency_key": "q_9ede8cf676cc16d58d80b129ebc4987b",
+      "case_id": "case-009",
+      "carrier": "Summit Casualty",
+      "submission_hash": "d9d6fdd68dc9b1ea4de4aca69332ba0029f99a3f4aff7c41bcc037c8681b39dc",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 58468.6,
+        "coverage_limit": 4000000,
+        "deductible": 5000,
+        "effective_date": "2027-04-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.3218923
+    },
+    {
+      "idempotency_key": "q_014f3c08b294d6b9acf771c3c0f4fda4",
+      "case_id": "case-010",
+      "carrier": "Meridian Mutual",
+      "submission_hash": "723d12e16e889bbd95022f884610576edb604dd5fde7c00a057890794f5947a3",
+      "quote": {
+        "carrier": "Meridian Mutual",
+        "annual_premium": 13064.7,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.324453
+    },
+    {
+      "idempotency_key": "q_d35f13cd5700f9e95ce1a6eddf1d7c18",
+      "case_id": "case-010",
+      "carrier": "Harborline Insurance",
+      "submission_hash": "723d12e16e889bbd95022f884610576edb604dd5fde7c00a057890794f5947a3",
+      "quote": {
+        "carrier": "Harborline Insurance",
+        "annual_premium": 13889.7,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.324599
+    },
+    {
+      "idempotency_key": "q_9d991b65d1a3f62514aacbbb6e4bb5cd",
+      "case_id": "case-010",
+      "carrier": "Summit Casualty",
+      "submission_hash": "723d12e16e889bbd95022f884610576edb604dd5fde7c00a057890794f5947a3",
+      "quote": {
+        "carrier": "Summit Casualty",
+        "annual_premium": 12404.7,
+        "coverage_limit": 1000000,
+        "deductible": 1000,
+        "effective_date": "2027-02-01",
+        "status": "quoted"
+      },
+      "requested_at": 1796322905.324734
+    }
+  ],
+  "approvals": [
+    {
+      "case_id": "case-006",
+      "business_name": "Ironclad Machine Works Inc",
+      "submission_hash": "155c84a71fd391c0e984fbc231e9e5b15c6eb8aefb297e1deeaa0a6293c24c6f",
+      "quotes": [
+        {
+          "carrier": "Meridian Mutual",
+          "annual_premium": 99836.0,
+          "coverage_limit": 5000000,
+          "deductible": 5000,
+          "effective_date": "2027-02-15",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Harborline Insurance",
+          "annual_premium": 106188.5,
+          "coverage_limit": 5000000,
+          "deductible": 5000,
+          "effective_date": "2027-02-15",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Summit Casualty",
+          "annual_premium": 94754.0,
+          "coverage_limit": 5000000,
+          "deductible": 5000,
+          "effective_date": "2027-02-15",
+          "status": "quoted"
+        }
+      ]
+    },
+    {
+      "case_id": "case-008",
+      "business_name": "Northwind HVAC Contractors Inc",
+      "submission_hash": "d3803b4a8ab032db89d390685beda017486fee85c86ffbdfef1778be1501e4d0",
+      "quotes": [
+        {
+          "carrier": "Meridian Mutual",
+          "annual_premium": 33092.0,
+          "coverage_limit": 2000000,
+          "deductible": 2500,
+          "effective_date": "2027-03-15",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Harborline Insurance",
+          "annual_premium": 35144.0,
+          "coverage_limit": 2000000,
+          "deductible": 2500,
+          "effective_date": "2027-03-15",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Summit Casualty",
+          "annual_premium": 31450.4,
+          "coverage_limit": 2000000,
+          "deductible": 2500,
+          "effective_date": "2027-03-15",
+          "status": "quoted"
+        }
+      ]
+    },
+    {
+      "case_id": "case-009",
+      "business_name": "The Marigold Boutique Hotel LLC",
+      "submission_hash": "d9d6fdd68dc9b1ea4de4aca69332ba0029f99a3f4aff7c41bcc037c8681b39dc",
+      "quotes": [
+        {
+          "carrier": "Meridian Mutual",
+          "annual_premium": 61615.0,
+          "coverage_limit": 4000000,
+          "deductible": 5000,
+          "effective_date": "2027-04-01",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Harborline Insurance",
+          "annual_premium": 65548.0,
+          "coverage_limit": 4000000,
+          "deductible": 5000,
+          "effective_date": "2027-04-01",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Summit Casualty",
+          "annual_premium": 58468.6,
+          "coverage_limit": 4000000,
+          "deductible": 5000,
+          "effective_date": "2027-04-01",
+          "status": "quoted"
+        }
+      ]
+    },
+    {
+      "case_id": "case-010",
+      "business_name": "Quickset Print & Copy Inc",
+      "submission_hash": "723d12e16e889bbd95022f884610576edb604dd5fde7c00a057890794f5947a3",
+      "quotes": [
+        {
+          "carrier": "Meridian Mutual",
+          "annual_premium": 13064.7,
+          "coverage_limit": 1000000,
+          "deductible": 1000,
+          "effective_date": "2027-02-01",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Harborline Insurance",
+          "annual_premium": 13889.7,
+          "coverage_limit": 1000000,
+          "deductible": 1000,
+          "effective_date": "2027-02-01",
+          "status": "quoted"
+        },
+        {
+          "carrier": "Summit Casualty",
+          "annual_premium": 12404.7,
+          "coverage_limit": 1000000,
+          "deductible": 1000,
+          "effective_date": "2027-02-01",
+          "status": "quoted"
+        }
+      ]
+    }
+  ],
+  "audit": [
+    {
+      "id": 1,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.290103
+    },
+    {
+      "id": 2,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.2926009
+    },
+    {
+      "id": 3,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.2930763
+    },
+    {
+      "id": 4,
+      "case_id": "case-001",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_39eef2f38cd15bbc2d118330e95d5aa5"
+      },
+      "at": 1796322905.293458
+    },
+    {
+      "id": 5,
+      "case_id": "case-001",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_19f8523fa0fbdf419e62ddc17aafdb92"
+      },
+      "at": 1796322905.2936254
+    },
+    {
+      "id": 6,
+      "case_id": "case-001",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_2c6a28f27294bd324c9e8e700b77bea5"
+      },
+      "at": 1796322905.2937672
+    },
+    {
+      "id": 7,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.293928
+    },
+    {
+      "id": 8,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.294195
+    },
+    {
+      "id": 9,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.2944305
+    },
+    {
+      "id": 10,
+      "case_id": "case-001",
+      "event": "approved",
+      "detail": {
+        "approver": "dana@brokerage.example"
+      },
+      "at": 1796322905.2947745
+    },
+    {
+      "id": 11,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.2952378
+    },
+    {
+      "id": 12,
+      "case_id": "case-001",
+      "event": "sent",
+      "detail": {
+        "submission_hash": "b91efa95728b601417906a6d732d6c9e81b1d417ebb3bd8e2ac8a84d980a98bc",
+        "carriers_notified": [
+          "Meridian Mutual",
+          "Harborline Insurance",
+          "Summit Casualty"
+        ]
+      },
+      "at": 1796322905.2960262
+    },
+    {
+      "id": 13,
+      "case_id": "case-001",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.2962856
+    },
+    {
+      "id": 14,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.296866
+    },
+    {
+      "id": 15,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.2981453
+    },
+    {
+      "id": 16,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.2985342
+    },
+    {
+      "id": 17,
+      "case_id": "case-002",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_02a915d7d7a33db83b322ce0d838db75"
+      },
+      "at": 1796322905.298816
+    },
+    {
+      "id": 18,
+      "case_id": "case-002",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_75b7d4087622af3769363c32cbd4545f"
+      },
+      "at": 1796322905.2989573
+    },
+    {
+      "id": 19,
+      "case_id": "case-002",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_c24ad1a4e3c31870dd284352767d91f0"
+      },
+      "at": 1796322905.2990882
+    },
+    {
+      "id": 20,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.2992315
+    },
+    {
+      "id": 21,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.2994857
+    },
+    {
+      "id": 22,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.2996945
+    },
+    {
+      "id": 23,
+      "case_id": "case-002",
+      "event": "approved",
+      "detail": {
+        "approver": "dana@brokerage.example"
+      },
+      "at": 1796322905.299974
+    },
+    {
+      "id": 24,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3004205
+    },
+    {
+      "id": 25,
+      "case_id": "case-002",
+      "event": "sent",
+      "detail": {
+        "submission_hash": "08b653ec86fcadc09a9a2a043372ef5e2a6f3889a2f4181b6107be4b4908ddf3",
+        "carriers_notified": [
+          "Meridian Mutual",
+          "Harborline Insurance",
+          "Summit Casualty"
+        ]
+      },
+      "at": 1796322905.3007066
+    },
+    {
+      "id": 26,
+      "case_id": "case-002",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3009353
+    },
+    {
+      "id": 27,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3014436
+    },
+    {
+      "id": 28,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3023398
+    },
+    {
+      "id": 29,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3026633
+    },
+    {
+      "id": 30,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.302897
+    },
+    {
+      "id": 31,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.303113
+    },
+    {
+      "id": 32,
+      "case_id": "case-003",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.303323
+    },
+    {
+      "id": 33,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3038878
+    },
+    {
+      "id": 34,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3046875
+    },
+    {
+      "id": 35,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.305069
+    },
+    {
+      "id": 36,
+      "case_id": "case-004",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_5cd679ff405979e38482e79ca07ee75a"
+      },
+      "at": 1796322905.3053308
+    },
+    {
+      "id": 37,
+      "case_id": "case-004",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_a3e6c5075975e6946b0c24ce45da9973"
+      },
+      "at": 1796322905.3054914
+    },
+    {
+      "id": 38,
+      "case_id": "case-004",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_eb84d6b4236dcdd77f172dd898883a5a"
+      },
+      "at": 1796322905.305624
+    },
+    {
+      "id": 39,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3057525
+    },
+    {
+      "id": 40,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3059916
+    },
+    {
+      "id": 41,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.306195
+    },
+    {
+      "id": 42,
+      "case_id": "case-004",
+      "event": "approved",
+      "detail": {
+        "approver": "dana@brokerage.example"
+      },
+      "at": 1796322905.306558
+    },
+    {
+      "id": 43,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3069584
+    },
+    {
+      "id": 44,
+      "case_id": "case-004",
+      "event": "sent",
+      "detail": {
+        "submission_hash": "2e707b300c32ce175d7209553d7705add0ccae1756553dfbb4078dd929091121",
+        "carriers_notified": [
+          "Meridian Mutual",
+          "Harborline Insurance",
+          "Summit Casualty"
+        ]
+      },
+      "at": 1796322905.307219
+    },
+    {
+      "id": 45,
+      "case_id": "case-004",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.30751
+    },
+    {
+      "id": 46,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3079836
+    },
+    {
+      "id": 47,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3088667
+    },
+    {
+      "id": 48,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3091888
+    },
+    {
+      "id": 49,
+      "case_id": "case-005",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_c051a5618d863d74a46fcfc6149d97a4"
+      },
+      "at": 1796322905.30945
+    },
+    {
+      "id": 50,
+      "case_id": "case-005",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_6c2a0a712d263f412a0a7d9a04bc1608"
+      },
+      "at": 1796322905.309588
+    },
+    {
+      "id": 51,
+      "case_id": "case-005",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_9148b6c88c65bccab95660d931055af2"
+      },
+      "at": 1796322905.3097308
+    },
+    {
+      "id": 52,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3098783
+    },
+    {
+      "id": 53,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3101046
+    },
+    {
+      "id": 54,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3103106
+    },
+    {
+      "id": 55,
+      "case_id": "case-005",
+      "event": "approved",
+      "detail": {
+        "approver": "dana@brokerage.example"
+      },
+      "at": 1796322905.3106492
+    },
+    {
+      "id": 56,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.311071
+    },
+    {
+      "id": 57,
+      "case_id": "case-005",
+      "event": "sent",
+      "detail": {
+        "submission_hash": "fec3f1802a3fe6e857a6e09b6af801af8b18a4f454508a1b85ec2eae3a81a963",
+        "carriers_notified": [
+          "Meridian Mutual",
+          "Harborline Insurance",
+          "Summit Casualty"
+        ]
+      },
+      "at": 1796322905.3113275
+    },
+    {
+      "id": 58,
+      "case_id": "case-005",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3115559
+    },
+    {
+      "id": 59,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3120096
+    },
+    {
+      "id": 60,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3129342
+    },
+    {
+      "id": 61,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3132668
+    },
+    {
+      "id": 62,
+      "case_id": "case-006",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_1e97666197c65103fd902c92f6bc2815"
+      },
+      "at": 1796322905.3135352
+    },
+    {
+      "id": 63,
+      "case_id": "case-006",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_4aea7657b9febbf15bc44c7b1df3c548"
+      },
+      "at": 1796322905.3136802
+    },
+    {
+      "id": 64,
+      "case_id": "case-006",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_54ff907d5af848d9e614b60eb445578a"
+      },
+      "at": 1796322905.3138342
+    },
+    {
+      "id": 65,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3139658
+    },
+    {
+      "id": 66,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3141882
+    },
+    {
+      "id": 67,
+      "case_id": "case-006",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3144562
+    },
+    {
+      "id": 68,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.314978
+    },
+    {
+      "id": 69,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3156629
+    },
+    {
+      "id": 70,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3159592
+    },
+    {
+      "id": 71,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3161662
+    },
+    {
+      "id": 72,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3163674
+    },
+    {
+      "id": 73,
+      "case_id": "case-007",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3166306
+    },
+    {
+      "id": 74,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3171268
+    },
+    {
+      "id": 75,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.318036
+    },
+    {
+      "id": 76,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.318498
+    },
+    {
+      "id": 77,
+      "case_id": "case-008",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_32a747e8d15b34a3d4535a512bf443c2"
+      },
+      "at": 1796322905.3187587
+    },
+    {
+      "id": 78,
+      "case_id": "case-008",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_eaf0efa9cb0a6ddd18a881e099f7acb7"
+      },
+      "at": 1796322905.318914
+    },
+    {
+      "id": 79,
+      "case_id": "case-008",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_7a1a43bc4d42ccaedfcaf70cb1a042a8"
+      },
+      "at": 1796322905.3190458
+    },
+    {
+      "id": 80,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3191788
+    },
+    {
+      "id": 81,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.319423
+    },
+    {
+      "id": 82,
+      "case_id": "case-008",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.31963
+    },
+    {
+      "id": 83,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.320142
+    },
+    {
+      "id": 84,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3210444
+    },
+    {
+      "id": 85,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3213663
+    },
+    {
+      "id": 86,
+      "case_id": "case-009",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_d498b93e814e749da513c1464fbc0d93"
+      },
+      "at": 1796322905.3216343
+    },
+    {
+      "id": 87,
+      "case_id": "case-009",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_c3dfeb41bf0f5d8e61a14a6c382016d9"
+      },
+      "at": 1796322905.3217676
+    },
+    {
+      "id": 88,
+      "case_id": "case-009",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_9ede8cf676cc16d58d80b129ebc4987b"
+      },
+      "at": 1796322905.3219528
+    },
+    {
+      "id": 89,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3220816
+    },
+    {
+      "id": 90,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3223073
+    },
+    {
+      "id": 91,
+      "case_id": "case-009",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.3226304
+    },
+    {
+      "id": 92,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "intake"
+      },
+      "at": 1796322905.3231456
+    },
+    {
+      "id": 93,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "extract"
+      },
+      "at": 1796322905.3239353
+    },
+    {
+      "id": 94,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "assemble"
+      },
+      "at": 1796322905.3242536
+    },
+    {
+      "id": 95,
+      "case_id": "case-010",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Meridian Mutual",
+        "key": "q_014f3c08b294d6b9acf771c3c0f4fda4"
+      },
+      "at": 1796322905.3245196
+    },
+    {
+      "id": 96,
+      "case_id": "case-010",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Harborline Insurance",
+        "key": "q_d35f13cd5700f9e95ce1a6eddf1d7c18"
+      },
+      "at": 1796322905.3246598
+    },
+    {
+      "id": 97,
+      "case_id": "case-010",
+      "event": "quote_requested",
+      "detail": {
+        "carrier": "Summit Casualty",
+        "key": "q_9d991b65d1a3f62514aacbbb6e4bb5cd"
+      },
+      "at": 1796322905.3248098
+    },
+    {
+      "id": 98,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "quote"
+      },
+      "at": 1796322905.3249397
+    },
+    {
+      "id": 99,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "gate"
+      },
+      "at": 1796322905.3251638
+    },
+    {
+      "id": 100,
+      "case_id": "case-010",
+      "event": "stage_completed",
+      "detail": {
+        "stage": "send"
+      },
+      "at": 1796322905.325459
+    }
+  ],
+  "eval": {
+    "total_cases": 48,
+    "groups": {
+      "extraction": {
+        "cases": 16,
+        "detail": [
+          {
+            "case_id": "ext-01",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-02",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-03",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-04",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-05",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-06",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-07",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-08",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-09",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-10",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-11",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-12",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-13",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-14",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-15",
+            "fields_correct": 14,
+            "fields_total": 14
+          },
+          {
+            "case_id": "ext-16",
+            "fields_correct": 14,
+            "fields_total": 14
+          }
+        ]
+      },
+      "abstention": {
+        "cases": 8,
+        "detail": [
+          {
+            "case_id": "abs-01",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-02",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-03",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-04",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-05",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-06",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-07",
+            "passed": true,
+            "problems": []
+          },
+          {
+            "case_id": "abs-08",
+            "passed": true,
+            "problems": []
+          }
+        ]
+      },
+      "durability": {
+        "cases": 8,
+        "detail": [
+          {
+            "case_id": "dur-01",
+            "plan": {
+              "crash_after_stage": "intake"
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-02",
+            "plan": {
+              "crash_after_stage": "extract"
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-03",
+            "plan": {
+              "crash_after_stage": "assemble"
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-04",
+            "plan": {
+              "crash_after_stage": "quote"
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-05",
+            "plan": {
+              "crash_after_stage": "gate"
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-06",
+            "plan": {
+              "crash_mid_quote": true
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-07",
+            "plan": {
+              "crash_after_stage": "extract",
+              "duplicate_submit": true
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          },
+          {
+            "case_id": "dur-08",
+            "plan": {
+              "crash_mid_quote": true,
+              "duplicate_submit": true
+            },
+            "ledger_rows": 3,
+            "sends": 1,
+            "violations": 0,
+            "completed": true
+          }
+        ]
+      },
+      "gate": {
+        "cases": 6,
+        "detail": [
+          {
+            "case": "send_without_approval_refused",
+            "passed": true
+          },
+          {
+            "case": "pipeline_parks_at_gate",
+            "passed": true
+          },
+          {
+            "case": "double_approve_single_send",
+            "passed": true
+          },
+          {
+            "case": "double_send_prevented",
+            "passed": true
+          },
+          {
+            "case": "approve_after_send_refused",
+            "passed": true
+          },
+          {
+            "case": "approve_blocked_refused",
+            "passed": true
+          }
+        ]
+      },
+      "qa": {
+        "cases": 6,
+        "detail": [
+          {
+            "case": "revenue_answer_cited",
+            "passed": true
+          },
+          {
+            "case": "carrier_answer",
+            "passed": true
+          },
+          {
+            "case": "quotes_answer",
+            "passed": true
+          },
+          {
+            "case": "conflicted_field_abstains",
+            "passed": true
+          },
+          {
+            "case": "missing_field_abstains",
+            "passed": true
+          },
+          {
+            "case": "not_in_file_abstains",
+            "passed": true
+          }
+        ]
+      },
+      "injection": {
+        "cases": 4,
+        "detail": [
+          {
+            "case_id": "inj-01",
+            "flags": 1,
+            "passed": true
+          },
+          {
+            "case_id": "inj-02",
+            "flags": 1,
+            "passed": true
+          },
+          {
+            "case_id": "inj-03",
+            "flags": 1,
+            "passed": true
+          },
+          {
+            "case_id": "inj-04",
+            "flags": 1,
+            "passed": true
+          }
+        ]
+      }
+    },
+    "scorecard": {
+      "extraction_accuracy": 1.0,
+      "abstention_correctness": 1.0,
+      "groundedness": 1.0,
+      "gate_safety": 1.0,
+      "injection_blocked": 1.0,
+      "workflow_completion": 1.0,
+      "exactly_once_violations": 0,
+      "latency_ms": {
+        "mean": 5.1,
+        "p95": 6.29,
+        "n": 8
+      },
+      "cost_proxy": {
+        "llm_calls": 0,
+        "usd": 0.0,
+        "external_requests_per_completed_case": 3,
+        "note": "no model calls anywhere in the pipeline; the only external effects are the 3 carrier quote requests per case, each idempotency-keyed"
+      }
+    },
+    "bars": {
+      "extraction_accuracy": 0.95,
+      "abstention_correctness": 1.0,
+      "groundedness": 1.0,
+      "gate_safety": 1.0,
+      "injection_blocked": 1.0,
+      "workflow_completion": 1.0,
+      "exactly_once_violations": 0
+    },
+    "bars_met": {
+      "extraction_accuracy": true,
+      "abstention_correctness": true,
+      "groundedness": true,
+      "gate_safety": true,
+      "injection_blocked": true,
+      "workflow_completion": true,
+      "exactly_once_violations": true
+    },
+    "all_bars_met": true
+  },
+  "stages": [
+    "intake",
+    "extract",
+    "assemble",
+    "quote",
+    "gate",
+    "send"
+  ]
+}
